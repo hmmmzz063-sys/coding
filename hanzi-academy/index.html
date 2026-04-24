@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hanzi Academy - Kursus Bahasa Mandarin</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Menggunakan font Serif untuk kesan tradisional dan Poppins untuk kesan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Hanzi <span>Academy</span> <span class="hanzi-char">汉字</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#keunggulan">Keunggulan</a></li>
+                    <li><a href="#program">Program</a></li>
+                    <li><a href="#daftar" class="btn-nav">Daftar Sekarang</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="beranda" class="hero">
+        <div class="hero-content">
+            <h2>Kuasai Bahasa Mandarin,<br> Buka Peluang Dunia!</h2>
+            <p>Belajar Mandarin lebih mudah, interaktif, dan menyenangkan bersama Hanzi Academy. Raih skor HSK impianmu sekarang.</p>
+            <button id="cta-btn" class="btn-primary">Mulai Belajar 🚀</button>
+        </div>
+    </section>
+
+    <section id="keunggulan" class="features">
+        <h2>Mengapa Memilih Kami?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="icon">👩‍🏫</div>
+                <h3>Pengajar Profesional</h3>
+                <p>Dibimbing langsung oleh laoshi (guru) tersertifikasi dan native speaker berpengalaman.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">📚</div>
+                <h3>Kurikulum HSK</h3>
+                <p>Materi disesuaikan dengan standar ujian internasional HSK terbaru secara terstruktur.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">⏰</div>
+                <h3>Waktu Fleksibel</h3>
+                <p>Pilih kelas online atau offline sesuai dengan jadwal dan kesibukan Anda.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="banner-promo">
+        <div class="promo-text">
+            <h3>Diskon Spesial Imlek! 🏮</h3>
+            <p>Dapatkan potongan harga hingga 30% untuk pendaftaran kelas bulan ini.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Hanzi Academy. Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <!-- Modal Form Pendaftaran -->
+    <div id="register-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Daftar Hanzi Academy</h2>
+            <p style="margin-bottom: 20px; font-size: 0.9rem; color: #666;">Silakan isi formulir di bawah ini untuk bergabung.</p>
+            <form id="register-form">
+                <input type="text" placeholder="Nama Lengkap" required>
+                <input type="email" placeholder="Email Aktif" required>
+                <input type="tel" placeholder="Nomor WhatsApp" required>
+                <select required>
+                    <option value="">Pilih Program...</option>
+                    <option value="hsk1">Kelas Pemula (HSK 1-2)</option>
+                    <option value="hsk3">Kelas Menengah (HSK 3-4)</option>
+                    <option value="business">Mandarin Bisnis</option>
+                    <option value="kids">Mandarin untuk Anak</option>
+                </select>
+                <button type="submit" class="btn-primary" style="width: 100%;">Kirim Pendaftaran</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
